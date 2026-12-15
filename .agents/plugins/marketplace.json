@@ -10,7 +10,7 @@
         "source": "git-subdir",
         "url": "https://github.com/perhapsspy/project-legibility.git",
         "path": "./plugins/project-legibility",
-        "sha": "d06be1e523209d7ea49ae33224d85b7452673036"
+        "sha": "bb09c56147f6da560eee37d54ed36b7c02895164"
       },
       "policy": {
         "installation": "AVAILABLE",
