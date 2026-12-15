@@ -16,7 +16,6 @@ Then install the plugins you need:
 
 ```bash
 codex plugin add project-legibility@perhapsspy
-codex plugin add chatgpt-pro-reasoner@perhapsspy
 ```
 
 ## Claude Code installation
@@ -35,7 +34,8 @@ The publisher validator checks matching source identities and SHAs and the pinne
 | Name | Install | Product docs | Release notes |
 |---|---|---|---|
 | Project Legibility | `codex plugin add project-legibility@perhapsspy` | [Overview and usage](https://github.com/perhapsspy/project-legibility/blob/main/README.en.md) | [Changelog](https://github.com/perhapsspy/project-legibility/blob/main/CHANGELOG.en.md) |
-| ChatGPT Pro Reasoner | `codex plugin add chatgpt-pro-reasoner@perhapsspy` | [Overview and usage](https://github.com/perhapsspy/chatgpt-pro-reasoner/blob/main/README.en.md) | — |
+
+ChatGPT Pro Reasoner has been retired. Remove existing installations with `codex plugin remove chatgpt-pro-reasoner@perhapsspy`.
 
 ## Update and remove
 
@@ -45,11 +45,9 @@ codex plugin marketplace upgrade perhapsspy
 
 # Reinstall from the version selected by the catalog
 codex plugin add project-legibility@perhapsspy
-codex plugin add chatgpt-pro-reasoner@perhapsspy
 
 # Remove the plugin
 codex plugin remove project-legibility@perhapsspy
-codex plugin remove chatgpt-pro-reasoner@perhapsspy
 ```
 
 To remove the marketplace registration as well, remove its plugins first and then run:
